@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "65478293650",
+    "project_id": "jazz-jobup",
+    "storage_bucket": "jazz-jobup.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:65478293650:android:a7d411ff8253810c244e4b",
+        "android_client_info": {
+          "package_name": "com.econ.jobup.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkXjt7IVzxpkmcVy4Etpl0F7PLQchE-NQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
